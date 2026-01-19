@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bookly Customer Support</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>📚 Bookly Customer Support</h1>
+            <p>How can I help you today?</p>
+            <button id="resetBtn" class="reset-btn">New Conversation</button>
+        </div>
+        
+        <div class="chat-container" id="chatContainer">
+            <div class="message agent-message">
+                <div class="message-content">
+                    Hello! I'm your Bookly support agent. I can help you with:
+                    <ul>
+                        <li>Order status and tracking</li>
+                        <li>Returns and refunds</li>
+                        <li>Shipping information</li>
+                        <li>Password reset</li>
+                        <li>General questions</li>
+                    </ul>
+                    How can I assist you today?
+                </div>
+            </div>
+        </div>
+        
+        <div class="input-container">
+            <input 
+                type="text" 
+                id="messageInput" 
+                placeholder="Type your message here..." 
+                autocomplete="off"
+            >
+            <button id="sendBtn">Send</button>
+        </div>
+        
+        <div id="loadingIndicator" class="loading" style="display: none;">
+            Agent is thinking...
+        </div>
+    </div>
+    
+    <script src="/script.js"></script>
+</body>
+</html>
